@@ -12,7 +12,7 @@ Estudiante de **Licenciatura en Sistemas** en la Universidad ORT Uruguay, con in
 
 ## Proyectos
 
-- **[Lista de tareas](https://github.com/FlorenciaZalovich/lista-de-tareas):** aplicación web con HTML, CSS y JavaScript puro, con almacenamiento local y diseño responsive.
+- **[Lista de tareas](https://github.com/FlorenciaZalovich/Lista-de-tareas-HTML-CSS-y-JavaScript-puro):** aplicación web con HTML, CSS y JavaScript puro, con almacenamiento local y diseño responsive.
 - **[Dark Kitchen](https://github.com/FlorenciaZalovich/Dark-kitchen):** sistema de gestión de pedidos para una dark kitchen, con C# .NET y Angular.
 ## Contacto
 
