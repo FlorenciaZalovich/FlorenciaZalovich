@@ -13,8 +13,7 @@ Estudiante de **Licenciatura en Sistemas** en la Universidad ORT Uruguay, con in
 ## Proyectos
 
 - **[Lista de tareas](https://github.com/FlorenciaZalovich/lista-de-tareas):** aplicación web con HTML, CSS y JavaScript puro, con almacenamiento local y diseño responsive.
-- **Sistema de reservas cliente-servidor en C#:** proyecto de la materia Programación de Redes, en equipo.
-
+- **[Dark Kitchen](https://github.com/FlorenciaZalovich/Dark-kitchen):** sistema de gestión de pedidos para una dark kitchen, con C# .NET y Angular.
 ## Contacto
 
 - Email: zalovichflor@gmail.com
