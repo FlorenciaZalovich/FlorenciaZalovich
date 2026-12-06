@@ -13,15 +13,9 @@ Estudiante de **Licenciatura en Sistemas** en la Universidad ORT Uruguay, con in
 ## Proyectos
 
 - **[Lista de tareas](https://github.com/FlorenciaZalovich/lista-de-tareas):** aplicación web con HTML, CSS y JavaScript puro, con almacenamiento local y diseño responsive.
-- **Figuritas:** aplicación móvil para organizar un álbum de figuritas, desarrollada con Flutter y Firebase.
 - **Sistema de reservas cliente-servidor en C#:** proyecto de la materia Programación de Redes, en equipo.
-
-## Idiomas
-
-- Español: nativo
-- Inglés: C1
-- Hebreo: B1
 
 ## Contacto
 
+- Email: zalovichflor@gmail.com
 - LinkedIn: [florencia-zalovich](https://www.linkedin.com/in/florencia-zalovich-0639b3301/)
